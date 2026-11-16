@@ -4,8 +4,8 @@ def lines():
     with open(file) as f:
         return [x.strip() for x in f.readlines()]
 
-TEST = 0
-file = "input/" + ("test.txt" if TEST else "in.txt")
+import sys
+file = sys.argv[1]
 
 # Part 1:
 import re
