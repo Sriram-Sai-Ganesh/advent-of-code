@@ -23,9 +23,9 @@ def groups_of_ints():
     return [list(map(int, row)) for row in groups_of_lines()]
 
 
-TEST=0
+import sys
 
-file='input/'+('test.txt' if TEST else 'in.txt')
+file = sys.argv[1]
 
 p=print
 

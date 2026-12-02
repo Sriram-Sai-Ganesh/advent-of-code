@@ -2,9 +2,9 @@
 
 from collections import *
 
-TEST = 0
+import sys
 
-file = 'input/' + ('test.txt' if TEST else 'in.txt')
+file = sys.argv[1]
 
 
 # read all lines from file

@@ -1,7 +1,7 @@
 # https://adventofcode.com/2023/day/3
 
-TEST=0
-file='input/'+('test.txt' if TEST else 'in.txt')
+import sys
+file = sys.argv[1]
 
 # all lines from file
 def lines():

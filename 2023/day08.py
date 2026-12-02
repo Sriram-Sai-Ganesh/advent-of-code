@@ -1,8 +1,8 @@
 # https://adventofcode.com/2023/day/8
 
-TEST = 0
+import sys
 
-file = 'input/' + ('test.txt' if TEST else 'in.txt')
+file = sys.argv[1]
 
 from re import *
 from math import *
